@@ -17,14 +17,14 @@ Preview locally with `python -m http.server 8000` and open http://localhost:8000
 so jumping to a step of the walkthrough video only works on a server that does (GitHub Pages does).
 
 External resources: Google Fonts (Newsreader, Inter) and three.js 0.160.0 from jsDelivr (loaded only when the 3-D viewer
-scrolls into view). Icons are inline SVG; the attention equation is a pre-rendered inline SVG.
+scrolls into view). Icons are inline SVG.
 
 ## Page structure
 
 1. Title, authors, affiliations, venue and link buttons
 2. Teaser: a 14-second loop of LOUVRE volume V128 (16:9 file on wide screens, 4:5 file on phones) and a one-line tagline
-3. TL;DR, four key numbers, abstract and index terms, the five contributions (short cards; the paper's wording in a collapsible block)
-4. Method: Fig. 2, the four building blocks, the step-by-step walkthrough video (chapter buttons), Surface-Anchored Attention (Fig. 3)
+3. TL;DR, four key numbers, abstract and index terms
+4. Method: Fig. 2 and the step-by-step walkthrough video (chapter buttons)
 5. Datasets: LOUVRE (numbers of Table I, an annotated B-scan, availability), Duke DME and HCMS with their download pages
 6. Results: qualitative videos (tabs), Table II (the only table of the page: LOUVRE comparison, five-fold cross-validation; overall
    metrics first, per-layer Dice on request), interactive 3-D viewer, plain vs. surface-anchored attention (slider and layer thickness)
@@ -44,7 +44,7 @@ scrolls into view). Icons are inline SVG; the attention equation is a pre-render
 | `assets/video/teaser_wide.mp4`, `teaser_tall.mp4` (+ `.jpg` posters) | the teaser loop, 1920 x 1080 and 1080 x 1350 (phone version, every label at least 40 px); an inline script next to the video picks the file |
 | `assets/video/walkthrough.mp4`, `walkthrough.jpg`, `walkthrough_chapters.vtt` | the step-by-step pipeline video of the same volume (68 s, click to play; it follows B-scan 10 and, before its summary, shows the three best-segmented LOUVRE test volumes), its title poster and its chapters |
 | `assets/video/turntable.mp4`, `hero.mp4`, `sweep_duke.mp4`, `sweep_hcms.mp4` (+ posters) | qualitative videos, all on white: the seven label volumes and the rotating DCGFormer block of LOUVRE V76, B-scan sweeps of Duke DME and HCMS |
-| `assets/img/*.webp` | paper figures (Fig. 2, Fig. 3, layer-thickness figure), the before/after slider images (LOUVRE V45, B-scan 5) and the annotated LOUVRE B-scan (V60, B-scan 6) |
+| `assets/img/*.webp` | paper figures (Fig. 2, layer-thickness figure), the before/after slider images (LOUVRE V45, B-scan 5) and the annotated LOUVRE B-scan (V60, B-scan 6) |
 | `assets/img/og_card.jpg` | 1200 x 630 link-preview card |
 
 Videos below the fold carry `data-src` and receive their `src` from `main.js` when they scroll into view; they then
