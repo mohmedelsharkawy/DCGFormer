@@ -12,26 +12,6 @@ Mohamed Elsharkawy\*, Ibrahim Abdelhalim\*, Sadman Sakib, Moumen El-Melegy, Asem
 
 \* Equal contribution. Department of Bioengineering and Department of Ophthalmology and Visual Sciences (Kentucky Lions Eye Center), University of Louisville, Louisville, KY, USA.
 
-## Introduction
-
-Retinal layer thickness from optical coherence tomography (OCT) is a key biomarker of retinal and neurodegenerative disease, and its accuracy hinges on boundary placement. Yet volumetric networks relate features over fixed image neighborhoods, although layers shift between sparse B-scans and bend around lesions.
-
-**DCGFormer** is a transformer-based framework in which the retinal surfaces predicted by the network guide its own attention and decoding. Its core is **surface-anchored attention (SAA)**, which uses the predicted surfaces to shift inter-B-scan features, adapts the lateral and inter-B-scan attention spans to the predicted surface curvature, and weights this geometric guidance by surface confidence. An anisotropic encoder processes each B-scan separately, avoiding direct convolution across B-scans, and a surface-guided decoder refines the surfaces from coarse to fine and uses their signed-distance maps.
-
-The paper also introduces **LOUVRE**, a two-device benchmark of 244 macular OCT volumes (2,684 annotated B-scans) from healthy and diseased eyes with 11 separately annotated layers and bands. In patient-level five-fold cross-validation on LOUVRE and two public datasets (Duke DME and HCMS) against 16 retrained methods, DCGFormer attains the lowest boundary and thickness errors on all three.
-
-This repository provides the model, the training and evaluation code with the paper's metrics, converters for the two public datasets, the cross-validation splits, and the pretrained DCGFormer-S checkpoints of all folds.
-
-## Key Features
-
-* **Surface-Anchored Attention (SAA).** Predicted retinal geometry enters the attention operator directly: surface-derived alignment of the B-scans, curvature-adaptive attention spans and confidence gating regulate the volumetric feature interactions.
-* **Anisotropic backbone.** All convolutions and resamplings act within B-scans; information crosses the sparsely sampled B-scans only in the attention.
-* **Coarse-to-fine surface-guided decoding.** Ordered retinal surfaces are refined at every decoder level, and their gated signed-distance maps are fed to the decoder features.
-* **Differentiable rasterization.** The predicted surfaces are rendered into soft layer masks, which trains the surfaces with a region criterion.
-* **Optional ordering projection.** An inference-time projection that guarantees anatomically ordered layers (no layer-order violations by construction).
-* **Clinically relevant evaluation.** Dice, HD95, boundary error (BE) and layer-thickness error in µm (per-B-scan axial pixel size), and the topological error rate, with the definitions of the paper.
-* **Compact.** The default DCGFormer-S has 2.00 M parameters and 59.7 GFLOPs for an 11 × 256 × 256 volume (235 ms per volume on an NVIDIA A2 GPU in the paper); the configurations XS, M and L are available through `model_size`.
-
 ## Overview
 
 <p align="center">
