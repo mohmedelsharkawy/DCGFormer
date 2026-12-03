@@ -21,7 +21,7 @@ scrolls into view). Icons are inline SVG; the attention equation is a pre-render
 
 ## Page structure
 
-1. Title, authors, affiliations, venue and link buttons (the Paper button is disabled until the paper is public)
+1. Title, authors, affiliations, venue and link buttons
 2. Teaser: a 14-second loop of LOUVRE volume V128 (16:9 file on wide screens, 4:5 file on phones) and a one-line tagline
 3. TL;DR, four key numbers, abstract and index terms, the five contributions (short cards; the paper's wording in a collapsible block)
 4. Method: Fig. 2, the four building blocks, the step-by-step walkthrough video (chapter buttons), Surface-Anchored Attention (Fig. 3)
