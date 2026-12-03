@@ -1,0 +1,28 @@
+# LOUVRE: background (0) + 11 retinal layers, 11 B-scans per volume, 256 x 256 grid.
+# LOUVRE is not public yet (it will be released upon acceptance of the paper). The paper uses patient-level five-fold
+# cross-validation: all volumes of a patient are in the same fold. For your own data in the LOUVRE format, write a
+# patient-level split file (tools/make_cv_splits.py) and choose the fold with --fold 0..4.
+dataset: louvre
+data:
+  data_dir: data/LOUVRE            # folder of .npz volumes (format: README, "Data Preparation")
+  split: {mode: file, path: data/louvre_cv5.json, fold: 0}   # your own patient-level split file
+  ignore_index: 255
+model:
+  num_classes: 12
+  background_class: 0
+  img_size: [11, 256, 256]
+  model_size: S
+  dropout: 0.1
+train:
+  epochs: 100
+  lr: 1.0e-4
+  weight_decay: 0.01
+  span_lr_multiplier: 20.0
+  batch_size: 1
+  amp: true
+  grad_clip: 1.0
+  ema_decay: 0.0                   # no EMA on LOUVRE
+  seed: 42
+  augment: {flip: false, intensity: false, translation: 8}
+loss: {w_bnd: 0.5, w_surf: 0.02, w_rast: 0.5}
+layer_names: [NFL, GCL, IPL, INL, OPL, ONL, ELM, MZ, EZ, OPR, RPE]

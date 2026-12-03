@@ -1,0 +1,28 @@
+# HCMS: background (0) + 8 retinal layers, the 32 central of 49 B-scans, 256 x 256 grid.
+# Five-fold cross-validation over the 35 eyes (one eye per subject): 23 training / 5 validation / 7 test eyes per fold,
+# listed in configs/splits/hcms_cv5.json; choose the fold with --fold 0..4.
+dataset: hcms
+data:
+  data_dir: data/hcms_npz          # output of tools/prepare_hcms.py
+  split: {mode: file, path: configs/splits/hcms_cv5.json, fold: 0}
+  ignore_index: 255
+model:
+  num_classes: 9
+  background_class: 0
+  img_size: [32, 256, 256]
+  model_size: S
+  dropout: 0.1
+train:
+  epochs: 100
+  lr: 1.0e-4
+  weight_decay: 0.01
+  span_lr_multiplier: 20.0
+  batch_size: 1
+  amp: true
+  grad_clip: 1.0
+  ema_decay: 0.995
+  seed: 42
+  augment: {flip: false, intensity: false, translation: 8}
+  activation_checkpointing: true   # memory only; results are unchanged
+loss: {w_bnd: 0.5, w_surf: 0.02, w_rast: 0.5}
+layer_names: [RNFL, GCL+IPL, INL, OPL, ONL, IS, OS, RPE]

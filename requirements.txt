@@ -1,0 +1,10 @@
+# Tested with Python 3.10 (CPU and CUDA). For GPU training install the CUDA build of torch 2.4.1
+# that matches your driver (see https://pytorch.org/get-started/previous-versions/).
+torch==2.4.1
+numpy==2.2.6
+scipy==1.15.3
+PyYAML==6.0.3
+Pillow==10.4.0
+# only needed by the dataset converters in tools/
+opencv-python-headless==4.10.0.84
+h5py==3.16.0

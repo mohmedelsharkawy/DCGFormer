@@ -1,0 +1,27 @@
+# Duke DME: 7 retinal layers (labels 0..6), no background class (255 = outside the annotated retina, ignored).
+# 10 volumes (one eye per subject) x 11 annotated B-scans; five-fold cross-validation: fold k tests the sorted volumes
+# 2k+1 and 2k+2 (fold 0: Subject_01, Subject_02), validates on the next two and trains on the other six; --fold 0..4.
+dataset: duke
+data:
+  data_dir: data/duke_npz          # output of tools/prepare_duke.py
+  split: {mode: cv5, fold: 0}
+  ignore_index: 255
+model:
+  num_classes: 7
+  background_class: null
+  img_size: [11, 256, 256]
+  model_size: S
+  dropout: 0.1
+train:
+  epochs: 300
+  lr: 1.0e-4
+  weight_decay: 0.01
+  span_lr_multiplier: 20.0
+  batch_size: 1
+  amp: true
+  grad_clip: 1.0
+  ema_decay: 0.995
+  seed: 42
+  augment: {flip: true, intensity: true, translation: 8}
+loss: {w_bnd: 0.5, w_surf: 0.02, w_rast: 0.5}
+layer_names: [NFL, GCL+IPL, INL, OPL, ONL+IS, OS, RPE]
