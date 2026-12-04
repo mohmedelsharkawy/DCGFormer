@@ -589,6 +589,7 @@ input[type=range]:disabled { opacity: .35; }
 .bl-foot { margin: 14px 0 0; font-size: 13px; color: var(--muted); line-height: 1.55; }
 .bib { margin-top: 30px; }
 .bib .sub-title { text-align: left; }
+.foot-visits { margin-top: 6px !important; font-variant-numeric: tabular-nums; }
 .bibtex code { background: none; border: 0; padding: 0; border-radius: 0; font: inherit; color: inherit; white-space: pre; box-shadow: none; }
 .bibtex { margin: 10px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--r); background: var(--soft); overflow-x: auto; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink-2); }
 @media (max-width: 900px) {
