@@ -256,51 +256,6 @@
     <h2 class="sec-title">Results</h2>
   </div>
 
-  <!-- 7a. qualitative videos (pictures before the table) -->
-  <div class="sub" id="qualitative">
-    <div class="wrap">
-      <h3 class="sub-title">Qualitative results</h3>
-      <p class="lead lead-center">Predictions on held-out volumes, in motion. Wrongly labelled voxels are black.</p>
-    </div>
-    <div class="wrap-wide">
-      <div class="tabs" role="tablist" aria-label="Qualitative videos">
-        <button type="button" role="tab" id="tab-block" aria-controls="panel-block" aria-selected="true">LOUVRE · <span class="t-long">DCGFormer in 3-D</span><span class="t-short">3-D block</span></button>
-        <button type="button" role="tab" id="tab-duke" aria-controls="panel-duke" aria-selected="false" tabindex="-1">Duke DME · <span class="t-long">B-scan </span>sweep</button>
-        <button type="button" role="tab" id="tab-hcms" aria-controls="panel-hcms" aria-selected="false" tabindex="-1">HCMS · <span class="t-long">B-scan </span>sweep</button>
-      </div>
-
-      <!-- below-the-fold videos: data-src is set as src by main.js when the video comes into view (lazy); preload=metadata -->
-      <figure class="tabpanel" role="tabpanel" id="panel-block" aria-labelledby="tab-block">
-        <div class="stage stage-square"><video data-src="assets/video/hero.mp4" poster="assets/video/hero.jpg" width="800" height="800" muted loop playsinline preload="metadata" data-autoplay aria-label="Rotating 3-D block of the DCGFormer prediction for LOUVRE volume V76"></video></div>
-        <div class="legend legend-row" aria-label="Layer colours"><span><i style="background:#8CCBE6"></i>NFL</span><span><i style="background:#6FA8DC"></i>GCL</span><span><i style="background:#6F8FD0"></i>IPL</span><span><i style="background:#A58BCB"></i>INL</span><span><i style="background:#D889AE"></i>OPL</span><span><i style="background:#E9A47A"></i>ONL</span><span><i style="background:#E3C76B"></i>ELM</span><span><i style="background:#C3D37A"></i>MZ</span><span><i style="background:#8FC59A"></i>EZ</span><span><i style="background:#6DB7AE"></i>OPR</span><span><i style="background:#9AA7B8"></i>RPE</span></div>
-        <noscript><p class="cap"><a href="assets/video/hero.mp4">Open the video</a></p></noscript>
-        <figcaption>
-          <p class="cap cap-fig">DCGFormer’s prediction for V76 (the viewer’s volume) as a rotating block: 11 B-scans and 11 layers, flattened to the ILM for display.</p>
-        </figcaption>
-      </figure>
-
-      <figure class="tabpanel" role="tabpanel" id="panel-duke" aria-labelledby="tab-duke" hidden>
-        <div class="stage hscroll"><video data-src="assets/video/sweep_duke.mp4" poster="assets/video/sweep_duke.jpg" width="1862" height="396" muted loop playsinline preload="metadata" data-autoplay aria-label="B-scan sweep of Duke DME Subject 02: image, reference, DCGFormer, Y-Net and 3D U-Net"></video></div>
-        <p class="swipe-hint"><svg aria-hidden="true"><use href="#i-swipe"/></svg>Swipe the video sideways to see all five panels.</p>
-        <noscript><p class="cap"><a href="assets/video/sweep_duke.mp4">Open the video</a></p></noscript>
-        <figcaption>
-          <p class="cap cap-fig">Every B-scan of Duke DME Subject 02: image, reference and three methods, with the Dice of each B-scan (best of the three underlined). DCGFormer has the highest B-scan Dice on 8 of the 11 B-scans and Y-Net on the other&nbsp;3.</p>
-          <details class="more more-fig"><summary>Display notes</summary><p>Each method comes from the fold in which this eye is a test subject; 3D U-Net leaves visibly more black pixels. Columns without a reference annotation are cropped.</p></details>
-        </figcaption>
-      </figure>
-
-      <figure class="tabpanel" role="tabpanel" id="panel-hcms" aria-labelledby="tab-hcms" hidden>
-        <div class="stage hscroll"><video data-src="assets/video/sweep_hcms.mp4" poster="assets/video/sweep_hcms.jpg" width="1902" height="354" muted loop playsinline preload="metadata" data-autoplay aria-label="B-scan sweep of HCMS eye hc08: image, reference, DCGFormer, Y-Net and 3D U-Net"></video></div>
-        <p class="swipe-hint"><svg aria-hidden="true"><use href="#i-swipe"/></svg>Swipe the video sideways to see all five panels.</p>
-        <noscript><p class="cap"><a href="assets/video/sweep_hcms.mp4">Open the video</a></p></noscript>
-        <figcaption>
-          <p class="cap cap-fig">Every B-scan of HCMS eye hc08: image, reference and three methods, with the Dice of each B-scan (best of the three underlined). On HCMS the retinas deform little and the three segmentations look alike.</p>
-          <details class="more more-fig"><summary>Display notes</summary><p>Depth is stretched ×1.6 for display.</p></details>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
-
   <!-- 7b. comparison table -->
   <div class="sub" id="comparison">
     <div class="wrap">

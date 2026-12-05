@@ -7,7 +7,7 @@ function fail(err) {
   console.warn('3-D viewer:', err);
   root.classList.add('failed');
   const msg = root.querySelector('.viewer-msg');
-  if (msg) { msg.textContent = 'The 3-D viewer could not start (' + (err && err.message ? err.message : 'WebGL unavailable') + '). The videos under Qualitative results show the same volume.'; msg.hidden = false; }
+  if (msg) { msg.textContent = 'The 3-D viewer could not start (' + (err && err.message ? err.message : 'WebGL unavailable') + ').'; msg.hidden = false; }
 }
 if (root) {
   let started = false;
