@@ -264,24 +264,13 @@
     </div>
     <div class="wrap-wide">
       <div class="tabs" role="tablist" aria-label="Qualitative videos">
-        <button type="button" role="tab" id="tab-turn" aria-controls="panel-turn" aria-selected="true">LOUVRE · <span class="t-long">seven methods</span><span class="t-short">7 methods</span></button>
-        <button type="button" role="tab" id="tab-block" aria-controls="panel-block" aria-selected="false" tabindex="-1">LOUVRE · <span class="t-long">DCGFormer in 3-D</span><span class="t-short">3-D block</span></button>
+        <button type="button" role="tab" id="tab-block" aria-controls="panel-block" aria-selected="true">LOUVRE · <span class="t-long">DCGFormer in 3-D</span><span class="t-short">3-D block</span></button>
         <button type="button" role="tab" id="tab-duke" aria-controls="panel-duke" aria-selected="false" tabindex="-1">Duke DME · <span class="t-long">B-scan </span>sweep</button>
         <button type="button" role="tab" id="tab-hcms" aria-controls="panel-hcms" aria-selected="false" tabindex="-1">HCMS · <span class="t-long">B-scan </span>sweep</button>
       </div>
 
       <!-- below-the-fold videos: data-src is set as src by main.js when the video comes into view (lazy); preload=metadata -->
-      <figure class="tabpanel" role="tabpanel" id="panel-turn" aria-labelledby="tab-turn">
-        <div class="stage hscroll"><video data-src="assets/video/turntable.mp4" poster="assets/video/turntable.jpg" width="1840" height="980" muted loop playsinline preload="metadata" data-autoplay aria-label="Turntable of the reference and six methods on LOUVRE volume V76"></video></div>
-        <p class="swipe-hint"><svg aria-hidden="true"><use href="#i-swipe"/></svg>Swipe the video sideways to see all seven blocks.</p>
-        <noscript><p class="cap"><a href="assets/video/turntable.mp4">Open the video</a></p></noscript>
-        <figcaption>
-          <p class="cap cap-fig">The reference and six methods on LOUVRE volume V76 as solid blocks: wrong voxels are black on the sides, the top shows how much of each A-scan is mislabelled (grey) and <b class="red">red</b> marks A-scans whose layer order is violated.</p>
-          <details class="more more-fig"><summary>Display notes</summary><p>Under each block: volume Dice and mean layer-thickness error of the whole volume. The grey of the top face saturates at 40&nbsp;%. B-scans are flattened to the ILM for display; voxels more than 8 rows outside the reference retina and the image-border A-scans are not drawn.</p></details>
-        </figcaption>
-      </figure>
-
-      <figure class="tabpanel" role="tabpanel" id="panel-block" aria-labelledby="tab-block" hidden>
+      <figure class="tabpanel" role="tabpanel" id="panel-block" aria-labelledby="tab-block">
         <div class="stage stage-square"><video data-src="assets/video/hero.mp4" poster="assets/video/hero.jpg" width="800" height="800" muted loop playsinline preload="metadata" data-autoplay aria-label="Rotating 3-D block of the DCGFormer prediction for LOUVRE volume V76"></video></div>
         <div class="legend legend-row" aria-label="Layer colours"><span><i style="background:#8CCBE6"></i>NFL</span><span><i style="background:#6FA8DC"></i>GCL</span><span><i style="background:#6F8FD0"></i>IPL</span><span><i style="background:#A58BCB"></i>INL</span><span><i style="background:#D889AE"></i>OPL</span><span><i style="background:#E9A47A"></i>ONL</span><span><i style="background:#E3C76B"></i>ELM</span><span><i style="background:#C3D37A"></i>MZ</span><span><i style="background:#8FC59A"></i>EZ</span><span><i style="background:#6DB7AE"></i>OPR</span><span><i style="background:#9AA7B8"></i>RPE</span></div>
         <noscript><p class="cap"><a href="assets/video/hero.mp4">Open the video</a></p></noscript>
@@ -542,7 +531,7 @@
     <p class="foot-q">Questions: please open a <a href="https://github.com/mohmedelsharkawy/DCGFormer/issues" target="_blank" rel="noopener">GitHub issue</a>.</p>
     <p class="foot-note">LOUVRE volumes appear on this page only under anonymous indices (such as V128, V76, V60 and V45).</p>
     <p class="foot-date foot-visits" id="visits" hidden><span id="visits-n"></span></p>
-    <p class="foot-date">Last updated: <time datetime="2026-12-04">4 December 2026</time></p>
+    <p class="foot-date">Last updated: <time datetime="2026-12-05">5 December 2026</time></p>
   </div>
 </footer>
 

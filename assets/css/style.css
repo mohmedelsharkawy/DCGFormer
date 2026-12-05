@@ -518,7 +518,7 @@ input[type=range]:disabled { opacity: .35; }
   .t2-swipe { display: flex; align-items: center; gap: 6px; margin: 0; padding: 8px 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--accent-ink); }
   .hscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .hscroll video { width: auto; max-width: none; height: 230px; }
-  #panel-turn .hscroll video { height: 300px; }
+  .tabs [role=tab]:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; border-bottom: 0; margin-bottom: 16px; }
   .tabs [role=tab] { white-space: nowrap; font-size: 14px; padding: 9px 8px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
   .tabs [role=tab][aria-selected=true] { background: var(--ink); border-color: var(--ink); color: #fff; }

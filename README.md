@@ -43,7 +43,7 @@ scrolls into view). Icons are inline SVG.
 | `assets/data/viewer_meta.json`, `viewer_surfaces.u16`, `viewer_bscans.jpg` | surfaces of LOUVRE test volume V76 for the viewer (uint16, 7 methods x 12 surfaces x 11 B-scans x 256 A-scans, row x 4, B-scans flattened to the ILM for display; 65535 = A-scan not drawn) and its flattened B-scans |
 | `assets/video/teaser_wide.mp4`, `teaser_tall.mp4` (+ `.jpg` posters) | the teaser loop, 1920 x 1080 and 1080 x 1350 (phone version, every label at least 40 px); an inline script next to the video picks the file |
 | `assets/video/walkthrough.mp4`, `walkthrough.jpg`, `walkthrough_chapters.vtt` | the step-by-step pipeline video of the same volume (68 s, click to play; it follows B-scan 10 and, before its summary, shows the three best-segmented LOUVRE test volumes), its title poster and its chapters |
-| `assets/video/turntable.mp4`, `hero.mp4`, `sweep_duke.mp4`, `sweep_hcms.mp4` (+ posters) | qualitative videos, all on white: the seven label volumes and the rotating DCGFormer block of LOUVRE V76, B-scan sweeps of Duke DME and HCMS |
+| `assets/video/hero.mp4`, `sweep_duke.mp4`, `sweep_hcms.mp4` (+ posters) | qualitative videos, all on white: the rotating DCGFormer block of LOUVRE V76, B-scan sweeps of Duke DME and HCMS |
 | `assets/img/*.webp` | paper figures (Fig. 2, layer-thickness figure), the before/after slider images (LOUVRE V45, B-scan 5) and the annotated LOUVRE B-scan (V60, B-scan 6) |
 | `assets/img/og_card.jpg` | 1200 x 630 link-preview card |
 
